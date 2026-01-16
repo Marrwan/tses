@@ -1,0 +1,13 @@
+Django>=4.2,<5.0
+djangorestframework
+djangorestframework-simplejwt
+redis
+django-redis
+celery
+drf-spectacular
+drf-spectacular-sidecar
+gunicorn
+psycopg2-binary
+pycryptodomex
+phonenumbers
+requests
